@@ -1,0 +1,17 @@
+{
+ "name": "edge_regnet",
+ "group": "EDGE",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the random-weight probe",
+ "metric": "top-1 accuracy (36 classes)",
+ "value": 0.9301,
+ "chance": 0.302,
+ "first10_loss": 2.21818,
+ "last10_loss": 0.1342,
+ "gpu_h": 0.006,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 08:50",
+ "notes": "RegNetY-200MF (Radosavovic et al. 2020); regnety_002.pycls_in1k, 2.8 M parameters; ImageNet weights; 1000 steps x 64 crops at 224 px; linear probe on the frozen ImageNet features 0.8165; 26716 / 6699 crops; seed 777"
+}
